@@ -109,20 +109,19 @@
       </a>
 
       <ul class="hidden md:flex items-center gap-7 text-sm text-slate-600 dark:text-slate-400">
-        <li><a href="#about" class="nav-link hover:text-slate-900 dark:hover:text-white transition">About</a></li>
-        <li><a href="#experience" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Experience</a></li>
-        <li><a href="#projects" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Projects</a></li>
-        <li><a href="#skills" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Skills</a></li>
-        <li><a href="#contact" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Contact</a></li>
+        <li><a href="#about" data-i18n="nav_about" class="nav-link hover:text-slate-900 dark:hover:text-white transition">About</a></li>
+        <li><a href="#experience" data-i18n="nav_exp" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Experience</a></li>
+        <li><a href="#projects" data-i18n="nav_proj" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Projects</a></li>
+        <li><a href="#skills" data-i18n="nav_skills" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Skills</a></li>
+        <li><a href="#contact" data-i18n="nav_contact" class="nav-link hover:text-slate-900 dark:hover:text-white transition">Contact</a></li>
       </ul>
 
       <div class="flex items-center gap-2.5">
+        <button id="langToggle" type="button" aria-label="Switch language" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700/80 bg-white dark:bg-panel text-xs font-mono font-semibold text-slate-700 dark:text-slate-300 hover:border-violet-500 transition">🌐 ID</button>
         <button id="themeToggle" type="button" aria-label="Toggle theme" class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700/80 bg-white dark:bg-panel text-xs font-mono text-slate-700 dark:text-slate-300 hover:border-violet-500 transition">
           <span id="themeIcon">☀️ Light</span>
         </button>
-        <a href="#contact" class="hidden sm:inline-flex items-center px-3.5 py-1.5 rounded-lg bg-violetBrand hover:bg-violet-600 text-white text-xs font-semibold transition">
-          Hire / Contact
-        </a>
+        <a href="#contact" data-i18n="nav_cta" class="hidden sm:inline-flex items-center px-3.5 py-1.5 rounded-lg bg-violetBrand hover:bg-violet-600 text-white text-xs font-semibold transition">Hire / Contact</a>
         <button id="mobileMenuBtn" type="button" aria-label="Open menu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
           ☰
         </button>
@@ -131,11 +130,11 @@
 
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-obsidian px-6 py-4 space-y-3 text-sm">
-      <a href="#about" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">01 / About</a>
-      <a href="#experience" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">02 / Experience</a>
-      <a href="#projects" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">03 / Projects</a>
-      <a href="#skills" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">04 / Skills</a>
-      <a href="#contact" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">05 / Contact</a>
+      <a href="#about" data-i18n="mob_about" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">01 / About</a>
+      <a href="#experience" data-i18n="mob_exp" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">02 / Experience</a>
+      <a href="#projects" data-i18n="mob_proj" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">03 / Projects</a>
+      <a href="#skills" data-i18n="mob_skills" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">04 / Skills</a>
+      <a href="#contact" data-i18n="mob_contact" class="mobile-nav-link block text-slate-700 dark:text-slate-300 hover:text-violet-500">05 / Contact</a>
     </div>
   </nav>
 
@@ -146,7 +145,7 @@
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-medium">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          Open to Software, Backend &amp; AI Engineering Roles
+          <span data-i18n="hero_badge">Open to Software, Backend & AI Engineering Roles</span>
         </div>
 
         <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-[1.05]">
@@ -154,17 +153,13 @@
           <span class="gradient-name">Agriyansyah.</span>
         </h1>
 
-        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+        <p data-i18n-html="hero_bio" class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
           Informatics Engineering graduate building <strong class="text-slate-900 dark:text-slate-200 font-semibold">production web systems</strong>, <strong class="text-slate-900 dark:text-slate-200 font-semibold">backend architectures</strong>, and <strong class="text-slate-900 dark:text-slate-200 font-semibold">applied AI services</strong> — from enterprise distribution &amp; financial platforms to real-time computer vision.
         </p>
 
         <div class="flex flex-wrap gap-3 pt-1">
-          <a href="#projects" class="px-5 py-3 rounded-xl bg-violetBrand hover:bg-violet-600 text-white text-sm font-semibold shadow-lg shadow-violet-600/20 transition">
-            Explore My Work →
-          </a>
-          <button id="heroCopyEmailBtn" type="button" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-panel hover:border-violet-500 text-slate-800 dark:text-slate-200 text-sm font-semibold transition">
-            Copy Email
-          </button>
+          <a href="#projects" data-i18n="hero_work_btn" class="px-5 py-3 rounded-xl bg-violetBrand hover:bg-violet-600 text-white text-sm font-semibold shadow-lg shadow-violet-600/20 transition">Explore My Work →</a>
+          <button id="heroCopyEmailBtn" type="button" data-i18n="copy_email" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-panel hover:border-violet-500 text-slate-800 dark:text-slate-200 text-sm font-semibold transition">Copy Email</button>
           <a href="https://github.com/Shin1745" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-panel hover:border-violet-500 text-slate-700 dark:text-slate-300 text-sm font-mono transition">
             GitHub ↗
           </a>
@@ -177,7 +172,7 @@
         <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg">
           <div class="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-panel/80">
             <div class="font-mono text-xl font-bold text-violet-600 dark:text-violet-400">6+</div>
-            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Shipped Systems</div>
+            <div data-i18n="stat_shipped" class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Shipped Systems</div>
           </div>
           <div class="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-panel/80">
             <div class="font-mono text-xl font-bold text-emerald-600 dark:text-emerald-400">Full-Stack</div>
@@ -185,7 +180,7 @@
           </div>
           <div class="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-panel/80">
             <div class="font-mono text-xl font-bold text-sky-600 dark:text-sky-400">2026</div>
-            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">B.Sc. INSTIKI</div>
+            <div data-i18n="stat_edu" class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">B.Sc. INSTIKI</div>
           </div>
         </div>
       </div>
@@ -238,31 +233,31 @@
   <!-- 01 / ABOUT -->
   <section id="about" class="py-20 border-t border-slate-200/70 dark:border-slate-800/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">01 / ABOUT</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Engineering with real business impact.</h2>
+      <div data-i18n="sec_about_lbl" class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">01 / ABOUT</div>
+      <h2 data-i18n="sec_about_title" class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Engineering with real business impact.</h2>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         <div class="card-glow rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-6">
           <div class="w-10 h-10 rounded-xl bg-violet-500/15 text-violet-600 dark:text-violet-400 flex items-center justify-center font-mono font-bold mb-4">&lt;/&gt;</div>
-          <h3 class="font-bold text-lg mb-2">Full-Stack &amp; Backend</h3>
+          <h3 data-i18n="ab1_t" class="font-bold text-lg mb-2">Full-Stack &amp; Backend</h3>
           <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Designing scalable REST APIs, relational schemas, role-based access control, and responsive web apps using Node.js, Java, Laravel/PHP, Python, and MySQL.
+            <span data-i18n="ab1_p">Designing scalable REST APIs, relational schemas, role-based access control, and responsive web apps using Node.js, Java, Laravel/PHP, Python, and MySQL.</span>
           </p>
         </div>
 
         <div class="card-glow rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-6">
           <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-mono font-bold mb-4">AI</div>
-          <h3 class="font-bold text-lg mb-2">Applied AI &amp; Vision</h3>
+          <h3 data-i18n="ab2_t" class="font-bold text-lg mb-2">Applied AI &amp; Vision</h3>
           <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Building end-to-end intelligent services — from real-time CNN &amp; MediaPipe stress recognition via FastAPI to local LLM executive decision briefings with Ollama.
+            <span data-i18n="ab2_p">Building end-to-end intelligent services — from real-time CNN &amp; MediaPipe stress recognition via FastAPI to local LLM executive decision briefings with Ollama.</span>
           </p>
         </div>
 
         <div class="card-glow rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-6">
           <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center font-mono font-bold mb-4">DB</div>
-          <h3 class="font-bold text-lg mb-2">Enterprise Operations</h3>
+          <h3 data-i18n="ab3_t" class="font-bold text-lg mb-2">Enterprise Operations</h3>
           <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Translating messy real-world workflows — consignment logistics, multi-batch inventory, bank proof verification, and audit trails — into reliable production software.
+            <span data-i18n="ab3_p">Translating messy real-world workflows — consignment logistics, multi-batch inventory, bank proof verification, and audit trails — into reliable production software.</span>
           </p>
         </div>
       </div>
@@ -272,17 +267,17 @@
   <!-- 02 / EXPERIENCE -->
   <section id="experience" class="py-20 border-t border-slate-200/70 dark:border-slate-800/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">02 / EXPERIENCE &amp; EDUCATION</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-12">Track record</h2>
+      <div data-i18n="sec_exp_lbl" class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">02 / EXPERIENCE &amp; EDUCATION</div>
+      <h2 data-i18n="sec_exp_title" class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-12">Track record</h2>
 
       <div class="relative border-l-2 border-slate-200 dark:border-slate-800 pl-7 space-y-10 max-w-3xl">
         <!-- Current Role -->
         <div class="relative">
           <span class="absolute -left-[35px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-400 ring-4 ring-emerald-400/20"></span>
-          <div class="font-mono text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1">2025 — PRESENT</div>
+          <div data-i18n="exp1_date" class="font-mono text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1">2025 — PRESENT</div>
           <h3 class="text-xl font-bold">Software &amp; Systems Developer</h3>
           <div class="text-sm text-slate-500 dark:text-slate-400 mb-3">PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN)</div>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+          <ul data-i18n-html="exp1_list" class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
             <li>Architected and shipped <strong class="text-slate-800 dark:text-slate-200">SIMITRA v3</strong>, an end-to-end distribution, consignment, inventory, and financial control platform managing 46 regions, 23 agents, and 300+ partner outlets.</li>
             <li>Implemented 5-role JWT access control, two-stage BAST delivery workflows, GPS geofenced field visits, and dual-mode package + unit SKU stock tracking.</li>
             <li>Built automated Excel reconciliation, installment payment verification with receipt audit history, commission calculation, and local LLM executive briefings.</li>
@@ -295,7 +290,7 @@
           <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-1">MAR 2025 — JUN 2025</div>
           <h3 class="text-xl font-bold">Software Developer Intern</h3>
           <div class="text-sm text-slate-500 dark:text-slate-400 mb-3">PT Dimata Sora Jayate</div>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+          <ul data-i18n-html="exp2_list" class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
             <li>Engineered key modules for an Enterprise Plant Management System using Java, JSP/Servlets, and MySQL.</li>
             <li>Designed modular CRUD mechanisms, complex search filters, and database pagination.</li>
             <li>Integrated application layers with enterprise relational databases via JDBC.</li>
@@ -307,10 +302,10 @@
         <div class="relative">
           <span class="absolute -left-[35px] top-1.5 w-3.5 h-3.5 rounded-full bg-sky-500 ring-4 ring-sky-500/20"></span>
           <div class="font-mono text-xs font-semibold text-sky-600 dark:text-sky-400 mb-1">2022 — 2026</div>
-          <h3 class="text-xl font-bold">Bachelor's Degree in Informatics Engineering</h3>
+          <h3 data-i18n="edu_title" class="text-xl font-bold">Bachelor's Degree in Informatics Engineering</h3>
           <div class="text-sm text-slate-500 dark:text-slate-400 mb-2">Institut Bisnis dan Teknologi Indonesia (INSTIKI)</div>
           <p class="text-sm text-slate-600 dark:text-slate-400">
-            Focused on software engineering, database architecture, and applied artificial intelligence (Thesis: Real-Time Facial Expression &amp; Stress Recognition AI).
+            <span data-i18n="edu_desc">Focused on software engineering, database architecture, and applied artificial intelligence (Thesis: Real-Time Facial Expression &amp; Stress Recognition AI).</span>
           </p>
         </div>
       </div>
@@ -322,16 +317,16 @@
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
         <div>
-          <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">03 / PROJECTS</div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Selected work</h2>
+          <div data-i18n="sec_proj_lbl" class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">03 / PROJECTS</div>
+          <h2 data-i18n="sec_proj_title" class="text-3xl sm:text-4xl font-extrabold tracking-tight">Selected work</h2>
         </div>
 
         <!-- Interactive Category Filters -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects">
-          <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono transition">All (6)</button>
-          <button type="button" data-filter="enterprise" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">Enterprise &amp; Backend</button>
-          <button type="button" data-filter="ai" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">AI &amp; Vision</button>
-          <button type="button" data-filter="frontend" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">Frontend</button>
+          <button type="button" data-filter="all" data-i18n="flt_all" class="filter-btn active px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono transition">All (6)</button>
+          <button type="button" data-filter="enterprise" data-i18n="flt_ent" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">Enterprise &amp; Backend</button>
+          <button type="button" data-filter="ai" data-i18n="flt_ai" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">AI &amp; Vision</button>
+          <button type="button" data-filter="frontend" data-i18n="flt_fe" class="filter-btn px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-600 dark:text-slate-300 transition">Frontend</button>
         </div>
       </div>
 
@@ -344,7 +339,7 @@
           </div>
           <h3 class="text-2xl sm:text-3xl font-extrabold mb-3">SIMITRA v3 — Distribution, Consignment &amp; Financial Control</h3>
           <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-3xl mb-5 leading-relaxed">
-            Full-stack enterprise operations platform built for PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN). Unifies multi-region consignment logistics, two-stage BAST tracking, dual package &amp; SKU inventory, payment proof verification, reseller health scoring, and local LLM executive briefings.
+            <span data-i18n="p1_desc">Full-stack enterprise operations platform built for PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN). Unifies multi-region consignment logistics, two-stage BAST tracking, dual package &amp; SKU inventory, payment proof verification, reseller health scoring, and local LLM executive briefings.</span>
           </p>
           <div class="flex flex-wrap gap-2 mb-6">
             <span class="px-2.5 py-1 rounded-md border border-slate-300/80 dark:border-slate-700 font-mono text-[11px] text-slate-600 dark:text-slate-300">Node.js / Express</span>
@@ -355,9 +350,9 @@
           </div>
           <div class="flex flex-wrap items-center gap-4">
             <button type="button" data-case-study="simitra" class="open-case-btn font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 hover:underline underline-offset-4">
-              View Architecture &amp; Case Study ↗
+              <span data-i18n="p1_cta">View Architecture &amp; Case Study ↗</span>
             </button>
-            <span class="font-mono text-xs text-slate-500 italic">🔒 Private Enterprise Codebase (NDA)</span>
+            <span class="font-mono text-xs text-slate-500 italic"><span data-i18n="nda_private">🔒 Private Enterprise Codebase (NDA)</span></span>
           </div>
         </article>
 
@@ -369,7 +364,7 @@
           </div>
           <h3 class="text-2xl font-bold mb-2.5">Real-Time Stress Recognition AI</h3>
           <p class="text-sm text-slate-600 dark:text-slate-400 max-w-3xl mb-5 leading-relaxed">
-            A real-time AI web application that analyzes facial expressions through a webcam to estimate stress levels. Combines CNN image classification, MediaPipe facial landmark tracking, and fuzzy logic temporal smoothing over FastAPI.
+            <span data-i18n="p2_desc">A real-time AI web application that analyzes facial expressions through a webcam to estimate stress levels. Combines CNN image classification, MediaPipe facial landmark tracking, and fuzzy logic temporal smoothing over FastAPI.</span>
           </p>
           <div class="flex flex-wrap gap-2 mb-5">
             <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-600 dark:text-slate-300">Python</span>
@@ -379,7 +374,7 @@
             <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-600 dark:text-slate-300">FastAPI</span>
           </div>
           <button type="button" data-case-study="stress" class="open-case-btn font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 hover:underline underline-offset-4">
-            View Pipeline &amp; Case Study ↗
+            <span data-i18n="p2_cta">View Pipeline &amp; Case Study ↗</span>
           </button>
         </article>
 
@@ -389,7 +384,7 @@
             <div class="font-mono text-xs text-violet-600 dark:text-violet-400 mb-2">PROJECT / 03</div>
             <h3 class="text-xl font-bold mb-2">Inventra — Inventory Management</h3>
             <p class="text-sm text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
-              Full-stack backend application designed to manage product categories, track real-time stock balances, and automate inventory requests with domain services and validation.
+              <span data-i18n="p3_desc">Full-stack backend application designed to manage product categories, track real-time stock balances, and automate inventory requests with domain services and validation.</span>
             </p>
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-500 dark:text-slate-400">Laravel</span>
@@ -409,7 +404,7 @@
             <div class="font-mono text-xs text-violet-600 dark:text-violet-400 mb-2">PROJECT / 04</div>
             <h3 class="text-xl font-bold mb-2">Enterprise Plant MIS</h3>
             <p class="text-sm text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
-              Operational Management Information System engineered during internship at PT Dimata Sora Jayate to streamline plant management workflows and enterprise relational data.
+              <span data-i18n="p4_desc">Operational Management Information System engineered during internship at PT Dimata Sora Jayate to streamline plant management workflows and enterprise relational data.</span>
             </p>
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-500 dark:text-slate-400">Java</span>
@@ -418,7 +413,7 @@
               <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-500 dark:text-slate-400">JDBC</span>
             </div>
           </div>
-          <span class="font-mono text-xs text-slate-500 italic">🔒 Enterprise Code Base (Under NDA)</span>
+          <span class="font-mono text-xs text-slate-500 italic"><span data-i18n="nda_ent">🔒 Enterprise Code Base (Under NDA)</span></span>
         </article>
 
         <!-- PROJECT 05: WEATHER DASHBOARD -->
@@ -427,7 +422,7 @@
             <div class="font-mono text-xs text-violet-600 dark:text-violet-400 mb-2">PROJECT / 05</div>
             <h3 class="text-xl font-bold mb-2">Atmosphere Weather Dashboard</h3>
             <p class="text-sm text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
-              API-driven weather dashboard providing real-time environmental metrics, wind speeds, and atmospheric data via asynchronous REST API calls.
+              <span data-i18n="p5_desc">API-driven weather dashboard providing real-time environmental metrics, wind speeds, and atmospheric data via asynchronous REST API calls.</span>
             </p>
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-500 dark:text-slate-400">JavaScript</span>
@@ -447,7 +442,7 @@
             <div class="font-mono text-xs text-violet-600 dark:text-violet-400 mb-2">PROJECT / 06</div>
             <h3 class="text-xl font-bold mb-2">Browser Supply UI Clone</h3>
             <p class="text-sm text-slate-600 dark:text-slate-400 mb-5 leading-relaxed">
-              Responsive front-end website clone demonstrating pixel-accurate layout replication, modern component styling, and clean UI architecture.
+              <span data-i18n="p6_desc">Responsive front-end website clone demonstrating pixel-accurate layout replication, modern component styling, and clean UI architecture.</span>
             </p>
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="px-2.5 py-1 rounded-md border border-slate-200 dark:border-slate-700 font-mono text-[11px] text-slate-500 dark:text-slate-400">HTML5</span>
@@ -468,12 +463,12 @@
   <!-- 04 / SKILLS -->
   <section id="skills" class="py-20 border-t border-slate-200/70 dark:border-slate-800/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">04 / SKILLS</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Technical toolkit</h2>
+      <div data-i18n="sec_skills_lbl" class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-2">04 / SKILLS</div>
+      <h2 data-i18n="sec_skills_title" class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Technical toolkit</h2>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-5">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Languages</h3>
+          <h3 data-i18n="sk_lang" class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Languages</h3>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">JavaScript</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">Python</span>
@@ -484,7 +479,7 @@
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-5">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Backend &amp; Data</h3>
+          <h3 data-i18n="sk_be" class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Backend &amp; Data</h3>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">Node.js / Express</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">Laravel</span>
@@ -495,7 +490,7 @@
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-5">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">AI &amp; Vision</h3>
+          <h3 data-i18n="sk_ai" class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">AI &amp; Vision</h3>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">TensorFlow</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">OpenCV</span>
@@ -505,7 +500,7 @@
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-panel p-5">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Frontend &amp; Tools</h3>
+          <h3 data-i18n="sk_fe" class="font-bold text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 font-mono">Frontend &amp; Tools</h3>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">HTML5 / CSS3</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/90 text-xs font-medium">Tailwind CSS</span>
@@ -521,19 +516,17 @@
   <section id="contact" class="py-20 border-t border-slate-200/70 dark:border-slate-800/70">
     <div class="max-w-4xl mx-auto px-5 sm:px-8">
       <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-violet-600/10 via-white to-emerald-500/10 dark:from-violet-600/15 dark:via-panel dark:to-emerald-500/10 p-8 sm:p-12 text-center">
-        <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-3">05 / CONTACT</div>
-        <h2 class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Let's build something impactful.</h2>
+        <div data-i18n="sec_contact_lbl" class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-3">05 / CONTACT</div>
+        <h2 data-i18n="sec_contact_title" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Let's build something impactful.</h2>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto mb-8">
-          Open to full-time roles, backend &amp; full-stack engineering collaborations, and applied AI projects. Reach out directly via email or LinkedIn.
+          <span data-i18n="sec_contact_p">Open to full-time roles, backend &amp; full-stack engineering collaborations, and applied AI projects. Reach out directly via email or LinkedIn.</span>
         </p>
 
         <div class="flex flex-wrap justify-center gap-3">
           <a href="mailto:jjbb3175@gmail.com" class="px-6 py-3 rounded-xl bg-violetBrand hover:bg-violet-600 text-white text-sm font-semibold shadow-lg shadow-violet-600/20 transition">
-            Email Me — jjbb3175@gmail.com
+            <span data-i18n="btn_email_me">Email Me — jjbb3175@gmail.com</span>
           </a>
-          <button id="contactCopyEmailBtn" type="button" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-obsidian hover:border-violet-500 text-sm font-semibold transition">
-            Copy Address
-          </button>
+          <button id="contactCopyEmailBtn" type="button" data-i18n="copy_addr" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-obsidian hover:border-violet-500 text-sm font-semibold transition">Copy Address</button>
           <a href="https://github.com/Shin1745" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-obsidian hover:border-violet-500 text-sm font-mono transition">
             GitHub ↗
           </a>
@@ -549,7 +542,7 @@
   <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-8">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 font-mono">
       <span>© 2026 Muhammad Agriyansyah · Bekasi, Indonesia</span>
-      <span>Engineered with HTML, Tailwind CSS &amp; Vanilla JS</span>
+      <span data-i18n="footer_built">Engineered with HTML, Tailwind CSS &amp; Vanilla JS</span>
     </div>
   </footer>
 
@@ -565,6 +558,192 @@
 
   <script>
     const EMAIL = 'jjbb3175@gmail.com';
+
+    // 8. Bilingual Translation Engine (EN <-> ID)
+    let currentLang = 'en';
+    let currentTermCmd = 'whoami';
+    let openModalKey = null;
+
+    const I18N = {
+      en: {
+        nav_about: 'About', nav_exp: 'Experience', nav_proj: 'Projects', nav_skills: 'Skills', nav_contact: 'Contact',
+        nav_cta: 'Hire / Contact',
+        mob_about: '01 / About', mob_exp: '02 / Experience', mob_proj: '03 / Projects', mob_skills: '04 / Skills', mob_contact: '05 / Contact',
+        hero_badge: 'Open to Software, Backend & AI Engineering Roles',
+        hero_bio: 'Informatics Engineering graduate building <strong class="text-slate-900 dark:text-slate-200 font-semibold">production web systems</strong>, <strong class="text-slate-900 dark:text-slate-200 font-semibold">backend architectures</strong>, and <strong class="text-slate-900 dark:text-slate-200 font-semibold">applied AI services</strong> — from enterprise distribution &amp; financial platforms to real-time computer vision.',
+        hero_work_btn: 'Explore My Work →', copy_email: 'Copy Email', stat_shipped: 'Shipped Systems', stat_edu: 'B.Sc. INSTIKI',
+        sec_about_lbl: '01 / ABOUT', sec_about_title: 'Engineering with real business impact.',
+        ab1_t: 'Full-Stack & Backend',
+        ab1_p: 'Designing scalable REST APIs, relational schemas, role-based access control, and responsive web apps using Node.js, Java, Laravel/PHP, Python, and MySQL.',
+        ab2_t: 'Applied AI & Vision',
+        ab2_p: 'Building end-to-end intelligent services — from real-time CNN & MediaPipe stress recognition via FastAPI to local LLM executive decision briefings with Ollama.',
+        ab3_t: 'Enterprise Operations',
+        ab3_p: 'Translating messy real-world workflows — consignment logistics, multi-batch inventory, bank proof verification, and audit trails — into reliable production software.',
+        sec_exp_lbl: '02 / EXPERIENCE & EDUCATION', sec_exp_title: 'Track record', exp1_date: '2025 — PRESENT',
+        exp1_list: `<li>Architected and shipped <strong class="text-slate-800 dark:text-slate-200">SIMITRA v3</strong>, an end-to-end distribution, consignment, inventory, and financial control platform managing 46 regions, 23 agents, and 300+ partner outlets.</li>
+          <li>Implemented 5-role JWT access control, two-stage BAST delivery workflows, GPS geofenced field visits, and dual-mode package + unit SKU stock tracking.</li>
+          <li>Built automated Excel reconciliation, installment payment verification with receipt audit history, commission calculation, and local LLM executive briefings.</li>`,
+        exp2_list: `<li>Engineered key modules for an Enterprise Plant Management System using Java, JSP/Servlets, and MySQL.</li>
+          <li>Designed modular CRUD mechanisms, complex search filters, and database pagination.</li>
+          <li>Integrated application layers with enterprise relational databases via JDBC.</li>
+          <li>Performed system testing, code optimization, and database troubleshooting.</li>`,
+        edu_title: "Bachelor's Degree in Informatics Engineering",
+        edu_desc: 'Focused on software engineering, database architecture, and applied artificial intelligence (Thesis: Real-Time Facial Expression & Stress Recognition AI).',
+        sec_proj_lbl: '03 / PROJECTS', sec_proj_title: 'Selected work',
+        flt_all: 'All (6)', flt_ent: 'Enterprise & Backend', flt_ai: 'AI & Vision', flt_fe: 'Frontend',
+        p1_desc: 'Full-stack enterprise operations platform built for PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN). Unifies multi-region consignment logistics, two-stage BAST tracking, dual package & SKU inventory, payment proof verification, reseller health scoring, and local LLM executive briefings.',
+        p1_cta: 'View Architecture & Case Study ↗', nda_private: '🔒 Private Enterprise Codebase (NDA)',
+        p2_desc: 'A real-time AI web application that analyzes facial expressions through a webcam to estimate stress levels. Combines CNN image classification, MediaPipe facial landmark tracking, and fuzzy logic temporal smoothing over FastAPI.',
+        p2_cta: 'View Pipeline & Case Study ↗',
+        p3_desc: 'Full-stack backend application designed to manage product categories, track real-time stock balances, and automate inventory requests with domain services and validation.',
+        p4_desc: 'Operational Management Information System engineered during internship at PT Dimata Sora Jayate to streamline plant management workflows and enterprise relational data.',
+        nda_ent: '🔒 Enterprise Code Base (Under NDA)',
+        p5_desc: 'API-driven weather dashboard providing real-time environmental metrics, wind speeds, and atmospheric data via asynchronous REST API calls.',
+        p6_desc: 'Responsive front-end website clone demonstrating pixel-accurate layout replication, modern component styling, and clean UI architecture.',
+        sec_skills_lbl: '04 / SKILLS', sec_skills_title: 'Technical toolkit',
+        sk_lang: 'Languages', sk_be: 'Backend & Data', sk_ai: 'AI & Vision', sk_fe: 'Frontend & Tools',
+        sec_contact_lbl: '05 / CONTACT', sec_contact_title: "Let's build something impactful.",
+        sec_contact_p: 'Open to full-time roles, backend & full-stack engineering collaborations, and applied AI projects. Reach out directly via email or LinkedIn.',
+        btn_email_me: 'Email Me — jjbb3175@gmail.com', copy_addr: 'Copy Address',
+        footer_built: 'Engineered with HTML, Tailwind CSS & Vanilla JS',
+        toast_copied: 'Email copied: ',
+        lang_btn: '🌐 ID',
+        theme_light: '☀️ Light', theme_dark: '🌙 Dark'
+      },
+      id: {
+        nav_about: 'Tentang', nav_exp: 'Pengalaman', nav_proj: 'Proyek', nav_skills: 'Keahlian', nav_contact: 'Kontak',
+        nav_cta: 'Hubungi Saya',
+        mob_about: '01 / Tentang', mob_exp: '02 / Pengalaman', mob_proj: '03 / Proyek', mob_skills: '04 / Keahlian', mob_contact: '05 / Kontak',
+        hero_badge: 'Terbuka untuk Peran Software, Backend & AI Engineer',
+        hero_bio: 'Lulusan Teknik Informatika yang membangun <strong class="text-slate-900 dark:text-slate-200 font-semibold">sistem web produksi</strong>, <strong class="text-slate-900 dark:text-slate-200 font-semibold">arsitektur backend</strong>, dan <strong class="text-slate-900 dark:text-slate-200 font-semibold">layanan AI terapan</strong> — mulai dari platform distribusi &amp; keuangan perusahaan hingga computer vision real-time.',
+        hero_work_btn: 'Lihat Proyek Saya →', copy_email: 'Salin Email', stat_shipped: 'Sistem Dirilis', stat_edu: 'S1 INSTIKI',
+        sec_about_lbl: '01 / TENTANG SAYA', sec_about_title: 'Rekayasa perangkat lunak berdampak nyata.',
+        ab1_t: 'Full-Stack & Backend',
+        ab1_p: 'Merancang REST API yang skalabel, skema database relasional, hak akses berbasis peran (RBAC), dan aplikasi web responsif menggunakan Node.js, Java, Laravel/PHP, Python, dan MySQL.',
+        ab2_t: 'AI Terapan & Computer Vision',
+        ab2_p: 'Membangun sistem cerdas end-to-end — mulai dari deteksi stres real-time berbasis CNN & MediaPipe di FastAPI hingga ringkasan eksekutif LLM lokal dengan Ollama.',
+        ab3_t: 'Sistem Operasional Perusahaan',
+        ab3_p: 'Menerjemahkan alur kerja nyata — logistik konsinyasi, inventori multi-batch, verifikasi bukti transfer, dan jejak audit — menjadi perangkat lunak produksi yang andal.',
+        sec_exp_lbl: '02 / PENGALAMAN & PENDIDIKAN', sec_exp_title: 'Rekam jejak', exp1_date: '2025 — SEKARANG',
+        exp1_list: `<li>Merancang dan merilis <strong class="text-slate-800 dark:text-slate-200">SIMITRA v3</strong>, platform distribusi, konsinyasi, inventori, dan kontrol keuangan perusahaan yang mengelola 46 wilayah, 23 agen, dan 300+ toko mitra.</li>
+          <li>Menerapkan kontrol akses JWT 5 peran, alur pengiriman BAST dua tahap, kunjungan lapangan dengan geofence GPS, serta pelacakan stok ganda (paket 5-in-1 &amp; 5 SKU satuan).</li>
+          <li>Membangun rekonsiliasi Excel otomatis, verifikasi pembayaran cicilan dengan riwayat audit struk, perhitungan komisi agen, dan ringkasan eksekutif AI lokal.</li>`,
+        exp2_list: `<li>Mengembangkan modul inti untuk Enterprise Plant Management System menggunakan Java, JSP/Servlet, dan MySQL.</li>
+          <li>Merancang mekanisme CRUD modular, filter pencarian kompleks, dan paginasi database.</li>
+          <li>Mengintegrasikan lapisan aplikasi dengan database relasional perusahaan melalui JDBC.</li>
+          <li>Melakukan pengujian sistem, optimasi kode, serta troubleshooting database.</li>`,
+        edu_title: 'Sarjana (S1) Teknik Informatika',
+        edu_desc: 'Berfokus pada rekayasa perangkat lunak, arsitektur basis data, dan kecerdasan buatan terapan (Skripsi: Real-Time Facial Expression & Stress Recognition AI).',
+        sec_proj_lbl: '03 / PROYEK', sec_proj_title: 'Karya pilihan',
+        flt_all: 'Semua (6)', flt_ent: 'Enterprise & Backend', flt_ai: 'AI & Vision', flt_fe: 'Frontend',
+        p1_desc: 'Platform operasional perusahaan full-stack untuk PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN). Menyatukan logistik konsinyasi lintas wilayah, pelacakan BAST dua tahap, stok paket & satuan, verifikasi bukti transfer, skor kesehatan mitra, serta ringkasan eksekutif AI lokal.',
+        p1_cta: 'Lihat Arsitektur & Studi Kasus ↗', nda_private: '🔒 Kode Privat Perusahaan (NDA)',
+        p2_desc: 'Aplikasi web AI real-time yang menganalisis ekspresi wajah melalui webcam untuk mengestimasi tingkat stres. Menggabungkan klasifikasi citra CNN, pelacakan landmark wajah MediaPipe, dan perataan logika fuzzy melalui FastAPI.',
+        p2_cta: 'Lihat Alur Sistem & Studi Kasus ↗',
+        p3_desc: 'Aplikasi backend full-stack untuk mengelola kategori produk, memantau saldo stok secara real-time, dan mengotomatisasi permintaan inventori dengan domain service serta validasi terstruktur.',
+        p4_desc: 'Sistem Informasi Manajemen operasional yang dibangun saat magang di PT Dimata Sora Jayate untuk merapikan alur pengelolaan tanaman dan data relasional perusahaan.',
+        nda_ent: '🔒 Kode Enterprise (Dilindungi NDA)',
+        p5_desc: 'Dashboard cuaca berbasis API yang menampilkan metrik lingkungan, kecepatan angin, dan data atmosfer secara real-time melalui panggilan REST API asinkron.',
+        p6_desc: 'Kloning antarmuka web responsif yang mendemonstrasikan presisi tata letak, styling komponen modern, dan arsitektur UI yang bersih.',
+        sec_skills_lbl: '04 / KEAHLIAN', sec_skills_title: 'Perangkat teknis',
+        sk_lang: 'Bahasa Pemrograman', sk_be: 'Backend & Basis Data', sk_ai: 'AI & Computer Vision', sk_fe: 'Frontend & Alat',
+        sec_contact_lbl: '05 / KONTAK', sec_contact_title: 'Mari bangun sesuatu yang berdampak.',
+        sec_contact_p: 'Terbuka untuk peluang kerja penuh waktu, kolaborasi rekayasa backend & full-stack, serta proyek AI terapan. Hubungi langsung lewat email atau LinkedIn.',
+        btn_email_me: 'Kirim Email — jjbb3175@gmail.com', copy_addr: 'Salin Alamat',
+        footer_built: 'Dibangun dengan HTML, Tailwind CSS & Vanilla JS',
+        toast_copied: 'Email disalin: ',
+        lang_btn: '🌐 EN',
+        theme_light: '☀️ Terang', theme_dark: '🌙 Gelap'
+      }
+    };
+
+    const CASE_STUDIES_ID = {
+      simitra: `
+        <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-1">STUDI KASUS PRODUKSI</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">SIMITRA v3 — Operasional &amp; BI Perusahaan</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mb-5">Platform distribusi konsinyasi, inventori ganda, rekonsiliasi keuangan, dan analitik eksekutif end-to-end untuk PT Mahadiva Kosmetika Indonesia (JUVÉ SKIN).</p>
+        <div class="grid grid-cols-3 gap-3 mb-6">
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-emerald-600 dark:text-emerald-400">5 Peran</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">JWT RBAC</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-violet-600 dark:text-violet-400">6 Modul</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">Operasional Penuh</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-sky-600 dark:text-sky-400">AI Lokal</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">Ringkasan Ollama</div>
+          </div>
+        </div>
+        <h4 class="font-bold text-sm mb-2.5">Alur Operasional Inti</h4>
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs mb-6">
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">1. Batch Gudang</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">2. BAST-1 &amp; BAST-2</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">3. Penjualan &amp; Cicilan</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">4. Verifikasi Struk</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">5. BI &amp; Komisi</span>
+        </div>
+        <h4 class="font-bold text-sm mb-2">Sorotan Rekayasa Utama</h4>
+        <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+          <li>Membangun transaksi MySQL atomik untuk stok paket (5-in-1) dan 5 SKU produk satuan, mencegah selisih stok saat pengiriman, retur, maupun penjualan langsung.</li>
+          <li>Mengembangkan validasi kunjungan lapangan berbasis geofence GPS (radius 200 m) serta skor kesehatan mitra otomatis (recency, pertumbuhan, deteksi stok lambat, Smart Rebalance).</li>
+          <li>Menerapkan pelacakan pelunasan cicilan, riwayat audit penggantian foto struk permanen, serta perhitungan pencairan komisi agen otomatis.</li>
+        </ul>
+      `,
+      stress: `
+        <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400 mb-1">STUDI KASUS SKRIPSI</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Real-Time Stress Recognition AI</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mb-5">Layanan analisis ekspresi wajah dan klasifikasi tingkat stres berbasis webcam menggunakan TensorFlow, MediaPipe, dan FastAPI.</p>
+        <div class="grid grid-cols-3 gap-3 mb-6">
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-emerald-600 dark:text-emerald-400">~30 FPS</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">Kecepatan Proses</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-violet-600 dark:text-violet-400">CNN + Fuzzy</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">Arsitektur Model</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-slate-800 text-center">
+            <div class="font-mono text-lg font-bold text-sky-600 dark:text-sky-400">&lt; 50ms</div>
+            <div class="text-[11px] text-slate-500 uppercase mt-0.5">Latensi Inferensi</div>
+          </div>
+        </div>
+        <h4 class="font-bold text-sm mb-2.5">Alur Pipeline Sistem</h4>
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs mb-6">
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">1. Input Video</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">2. Deteksi Wajah MediaPipe</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">3. Klasifikasi CNN</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">4. Perataan Fuzzy Logic</span> →
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-violet-600 dark:text-violet-300">5. UI Real-Time</span>
+        </div>
+        <h4 class="font-bold text-sm mb-2">Sorotan Rekayasa Utama</h4>
+        <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+          <li>Mengintegrasikan deteksi bounding wajah MediaPipe untuk mengisolasi area wajah bersih sebelum masuk ke model CNN.</li>
+          <li>Menerapkan algoritma temporal smoothing dan hysteresis untuk menghilangkan kedipan klasifikasi emosi antar-frame.</li>
+          <li>Membangun endpoint REST asinkron dengan FastAPI untuk pengiriman frame berlatensi rendah dan umpan balik antarmuka real-time.</li>
+        </ul>
+      `
+    };
+
+    const TERMINAL_DATA_ID = {
+      whoami: `<div class="text-slate-400">$ whoami</div>
+        <div><span class="text-violet-400">const</span> dev = {</div>
+        <div class="pl-4">nama: <span class="text-emerald-400">"Muhammad Agriyansyah"</span>,</div>
+        <div class="pl-4">peran: <span class="text-emerald-400">"Software &amp; AI Developer"</span>,</div>
+        <div class="pl-4">domisili: <span class="text-emerald-400">"Bekasi, Indonesia"</span></div>
+        <div>};</div>`,
+      stack: `<div class="text-slate-400">$ cat stack.json</div>
+        <div><span class="text-sky-400">"backend"</span>: [<span class="text-emerald-400">"Node.js"</span>, <span class="text-emerald-400">"Java"</span>, <span class="text-emerald-400">"Laravel"</span>, <span class="text-emerald-400">"FastAPI"</span>],</div>
+        <div><span class="text-sky-400">"data"</span>: [<span class="text-emerald-400">"MySQL"</span>, <span class="text-emerald-400">"REST API"</span>, <span class="text-emerald-400">"JWT RBAC"</span>],</div>
+        <div><span class="text-sky-400">"ai"</span>: [<span class="text-emerald-400">"TensorFlow"</span>, <span class="text-emerald-400">"OpenCV"</span>, <span class="text-emerald-400">"Ollama"</span>]</div>`,
+      latest: `<div class="text-slate-400">$ git log -n 1 --stat</div>
+        <div class="text-emerald-400">feat(simitra-v3): sistem distribusi &amp; BI produksi</div>
+        <div class="text-slate-300 mt-1">• 46 wilayah · 23 agen · 305+ reseller aktif</div>
+        <div class="text-slate-300">• RBAC 5 peran, stok paket/satuan &amp; AI lokal</div>`
+    };
+
+
 
     // 1. Toast Helper
     let toastTimer = null;
@@ -582,7 +761,7 @@
 
     function copyEmail() {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(EMAIL).then(() => showToast('Email copied: ' + EMAIL)).catch(fallbackCopy);
+        navigator.clipboard.writeText(EMAIL).then(() => showToast(((typeof I18N !== 'undefined' && I18N[currentLang]) ? I18N[currentLang].toast_copied : 'Email copied: ') + EMAIL)).catch(fallbackCopy);
       } else {
         fallbackCopy();
       }
@@ -594,7 +773,7 @@
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
-      try { document.execCommand('copy'); showToast('Email copied: ' + EMAIL); } catch (_) { showToast(EMAIL); }
+      try { document.execCommand('copy'); showToast(((typeof I18N !== 'undefined' && I18N[currentLang]) ? I18N[currentLang].toast_copied : 'Email copied: ') + EMAIL); } catch (_) { showToast(EMAIL); }
       document.body.removeChild(ta);
     }
 
@@ -607,7 +786,8 @@
     function applyTheme(mode) {
       const isDark = mode !== 'light';
       document.documentElement.classList.toggle('dark', isDark);
-      if (themeIcon) themeIcon.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+      const d = (typeof I18N !== 'undefined' && I18N[currentLang]) ? I18N[currentLang] : { theme_light: '☀️ Light', theme_dark: '🌙 Dark' };
+      if (themeIcon) themeIcon.textContent = isDark ? d.theme_light : d.theme_dark;
       try { localStorage.setItem('ma_portfolio_theme', isDark ? 'dark' : 'light'); } catch (_) {}
     }
     try {
@@ -647,7 +827,9 @@
     };
     const termOut = document.getElementById('terminalOutput');
     function renderTerminal(cmd) {
-      if (termOut && TERMINAL_DATA[cmd]) termOut.innerHTML = TERMINAL_DATA[cmd];
+      currentTermCmd = cmd;
+      const src = (typeof currentLang !== 'undefined' && currentLang === 'id' && typeof TERMINAL_DATA_ID !== 'undefined') ? TERMINAL_DATA_ID : TERMINAL_DATA;
+      if (termOut && src[cmd]) termOut.innerHTML = src[cmd];
       document.querySelectorAll('.cmd-btn').forEach(b => b.classList.toggle('active', b.dataset.cmd === cmd));
     }
     document.querySelectorAll('.cmd-btn').forEach(btn => {
@@ -741,12 +923,15 @@
     const caseModal = document.getElementById('caseModal');
     const modalBody = document.getElementById('modalBody');
     function openCaseStudy(key) {
-      if (!caseModal || !modalBody || !CASE_STUDIES[key]) return;
-      modalBody.innerHTML = CASE_STUDIES[key];
+      const src = (typeof currentLang !== 'undefined' && currentLang === 'id' && typeof CASE_STUDIES_ID !== 'undefined') ? CASE_STUDIES_ID : CASE_STUDIES;
+      if (!caseModal || !modalBody || !src[key]) return;
+      openModalKey = key;
+      modalBody.innerHTML = src[key];
       caseModal.classList.add('open');
       caseModal.setAttribute('aria-hidden', 'false');
     }
     function closeCaseStudy() {
+      openModalKey = null;
       if (!caseModal) return;
       caseModal.classList.remove('open');
       caseModal.setAttribute('aria-hidden', 'true');
@@ -767,6 +952,42 @@
       sections.forEach(sec => { if (y >= sec.offsetTop) current = sec.id; });
       navLinks.forEach(a => a.classList.toggle('active-link', a.getAttribute('href') === '#' + current));
     }, { passive: true });
+
+    function applyLanguage(lang) {
+      currentLang = lang === 'id' ? 'id' : 'en';
+      const dict = I18N[currentLang];
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      const langBtn = document.getElementById('langToggle');
+      if (langBtn) langBtn.textContent = dict.lang_btn;
+      if (themeIcon) {
+        const isDark = document.documentElement.classList.contains('dark');
+        themeIcon.textContent = isDark ? dict.theme_light : dict.theme_dark;
+      }
+      renderTerminal(currentTermCmd);
+      if (openModalKey && caseModal?.classList.contains('open')) {
+        openCaseStudy(openModalKey);
+      }
+      try { localStorage.setItem('ma_portfolio_lang', currentLang); } catch (_) {}
+    }
+
+    document.getElementById('langToggle')?.addEventListener('click', () => {
+      applyLanguage(currentLang === 'en' ? 'id' : 'en');
+      showToast(currentLang === 'id' ? 'Bahasa diubah ke Indonesia' : 'Language switched to English');
+    });
+
+    try {
+      const savedLang = localStorage.getItem('ma_portfolio_lang');
+      if (savedLang === 'id') applyLanguage('id');
+    } catch (_) {}
+
   </script>
 </body>
 </html>
